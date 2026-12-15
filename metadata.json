@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA AI",
+  "description": "One Platform. Limitless Creativity. Unified AI workspace for conversational reasoning, content writing, study assistance, photo editing, video scripting, productivity tools, and live support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
